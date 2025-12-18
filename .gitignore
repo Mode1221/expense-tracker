@@ -1,0 +1,6 @@
+# .gitignore 파일 내용
+venv/
+expense-env/
+__pycache__/
+*.pyc
+.DS_Store
